@@ -622,13 +622,13 @@
   <details class="topic" id="kontakt">
     <summary><h2>Kontakt</h2></summary>
     <div class="topic-body">
-      <p>Dr. Miira Hill<br>
-      Universität Augsburg<br>
-      Lehrstuhl für Soziologie<br>
-      Philosophisch-Sozialwissenschaftliche Fakultät<br>
-      Universitätsstraße 10<br>
-      D-86159 Augsburg<br>
-      <a href="mailto:miira.hill@uni-a.de">miira.hill@uni-a.de</a></p>
+  <p>Dr. Miira Hill<br>
+    University of Augsburg<br>
+    Chair of Sociology<br>
+    Faculty of Philosophy and Social Sciences<br>
+    Universitätsstraße 10<br>
+    86159 Augsburg, Germany<br>
+<span id="email-contact">[E-Mail wird geladen...]</span></p>
       <p>
         <a href="https://www.uni-augsburg.de/en/fakultaet/philsoz/fakultat/soziologie/team/dr-miira-hill/" target="_blank" rel="noopener">Profilseite der Universität Augsburg</a><br>
         <a href="https://scholar.google.com/citations?user=T0YtfkUAAAAJ&hl=de" target="_blank" rel="noopener">Google Scholar</a><br>
@@ -641,14 +641,7 @@
   <!-- Rechtliche Angaben vor Veröffentlichung eigenständig prüfen und ergänzen. -->
   <section id="impressum">
     <h2>Impressum</h2>
-    <p>Verantwortlich für den Inhalt:<br>
-    Dr. Miira Hill<br>
-    Universität Augsburg<br>
-    Lehrstuhl für Soziologie<br>
-    Philosophisch-Sozialwissenschaftliche Fakultät<br>
-    Universitätsstraße 10<br>
-    D-86159 Augsburg<br>
-    E-Mail: <a href="mailto:miira.hill@uni-a.de">miira.hill@uni-a.de</a></p>
+   <p>Email: <span id="email-impressum">[E-Mail wird geladen...]</span></p>
   </section>
 
   <section id="datenschutz">
@@ -684,7 +677,18 @@
       });
     });
   }
+<script>
+(function(){
+  var user = "miira.hill";
+  var domain = "uni-a.de";
+  var emailHTML = '<a href="mailto:' + user + '@' + domain + '">' + user + '@' + domain + '</a>';
 
+  var spots = document.querySelectorAll('#email-contact, #email-impressum');
+  spots.forEach(function(spot){
+    spot.innerHTML = emailHTML;
+  });
+})();
+</script>
   // Akkordeon: Beim Öffnen eines Themas alle anderen automatisch schließen
   var topics = document.querySelectorAll('details.topic');
   topics.forEach(function(detail){
