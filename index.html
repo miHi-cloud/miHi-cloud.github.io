@@ -639,30 +639,37 @@
   </details>
 
   <!-- Rechtliche Angaben vor Veröffentlichung eigenständig prüfen und ergänzen. -->
-  <section id="impressum">
-    <h2>Impressum</h2>
-   <p>Email: <span id="email-impressum">[E-Mail wird geladen...]</span></p>
+   <section id="impressum">
+    <h2>Legal Notice</h2>
+    <p>Responsible for content:<br>
+    Dr. Miira Hill<br>
+    University of Augsburg<br>
+    Chair of Sociology<br>
+    Faculty of Philosophy and Social Sciences<br>
+    Universitätsstraße 10<br>
+    D-86159 Augsburg, Germany<br>
+    Email: <span id="email-impressum">[email loading…]</span></p>
   </section>
 
   <section id="datenschutz">
-    <h2>Datenschutz</h2>
-    <p>Verantwortliche Stelle im Sinne der Datenschutzgrundverordnung (DSGVO) ist Dr. Miira Hill, Universität Augsburg, Lehrstuhl für Soziologie, Universitätsstraße 10, D-86159 Augsburg, <a href="mailto:miira.hill@uni-a.de">miira.hill@uni-a.de</a>.</p>
+    <h2>Privacy Policy</h2>
+    <p>The controller responsible for data processing within the meaning of the General Data Protection Regulation (GDPR) is Dr. Miira Hill, University of Augsburg, Chair of Sociology, Universitätsstraße 10, D-86159 Augsburg, Germany, <span id="email-datenschutz">[email loading…]</span>.</p>
     <p><strong>Hosting</strong><br>
-    Diese Website wird über GitHub Pages gehostet, einen Dienst der GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA (Teil der Microsoft Corporation). Beim Aufruf dieser Seite verarbeitet GitHub automatisch sogenannte Server-Logfiles, die Ihr Browser übermittelt. Dies können u. a. sein: IP-Adresse, Datum und Uhrzeit der Anfrage, Browsertyp und -version, verwendetes Betriebssystem sowie die zuvor besuchte Seite (Referrer-URL). Diese Datenverarbeitung erfolgt durch GitHub als eigenständig verantwortliche Stelle; nähere Informationen finden Sie in der <a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement" target="_blank" rel="noopener">Datenschutzerklärung von GitHub</a>. Da der Dienst von einem Anbieter mit Sitz in den USA erbracht wird, ist eine Datenübermittlung in die USA nicht auszuschließen.</p>
-    <p><strong>Keine eigenen Cookies oder Tracking-Tools</strong><br>
-    Diese Website selbst setzt keine Cookies und bindet keine Analyse- oder Tracking-Dienste (z. B. Google Analytics) ein. Es werden auch keine Formulardaten über diese Seite erhoben.</p>
-    <p><strong>Kontaktaufnahme per E-Mail</strong><br>
-    Wenn Sie mich per E-Mail kontaktieren, werden die von Ihnen mitgeteilten Daten (u. a. Ihre E-Mail-Adresse sowie ggf. weitere im Nachrichtentext angegebene personenbezogene Daten) von mir ausschließlich zur Bearbeitung Ihrer Anfrage gespeichert und verarbeitet. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Beantwortung Ihrer Anfrage) bzw. Art. 6 Abs. 1 lit. b DSGVO, sofern die Kontaktaufnahme der Anbahnung eines Vertrags dient.</p>
-    <p><strong>Ihre Rechte</strong><br>
-    Sie haben das Recht auf Auskunft über die zu Ihrer Person gespeicherten Daten sowie auf deren Berichtigung, Löschung oder Einschränkung der Verarbeitung, ein Widerspruchsrecht gegen die Verarbeitung sowie das Recht auf Datenübertragbarkeit. Zudem können Sie sich mit einer Beschwerde an eine Datenschutzaufsichtsbehörde wenden.</p>
+    This website is hosted via GitHub Pages, a service provided by GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA (part of Microsoft Corporation). When this page is accessed, GitHub automatically processes so-called server log files transmitted by your browser. These may include, among other things: IP address, date and time of the request, browser type and version, operating system used, and the previously visited page (referrer URL). This data processing is carried out by GitHub as an independently responsible party; further information can be found in <a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement" target="_blank" rel="noopener">GitHub's Privacy Statement</a>. As the service is provided by a provider based in the USA, a transfer of data to the USA cannot be ruled out.</p>
+    <p><strong>No Own Cookies or Tracking Tools</strong><br>
+    This website itself does not set any cookies and does not integrate any analytics or tracking services (e.g., Google Analytics). No form data is collected via this website.</p>
+    <p><strong>Contact via Email</strong><br>
+    If you contact me by email, the data you provide (including your email address and any other personal data included in the text of your message) will be stored and processed by me solely for the purpose of handling your inquiry. The legal basis is Art. 6(1)(f) GDPR (legitimate interest in responding to your inquiry) or Art. 6(1)(b) GDPR, insofar as the contact serves to initiate a contract.</p>
+    <p><strong>Your Rights</strong><br>
+    You have the right to information about the data stored about you, as well as the right to rectification, erasure, or restriction of processing, the right to object to processing, and the right to data portability. You may also lodge a complaint with a data protection supervisory authority.</p>
   </section>
 
-  <footer>© Dr. Miira Hill · <a href="#impressum">Impressum</a> · <a href="#datenschutz">Datenschutz</a></footer>
+  <footer>© Dr. Miira Hill · <a href="#impressum">Legal Notice</a> · <a href="#datenschutz">Privacy Policy</a></footer>
 </main>
 
 <script>
 (function(){
-  // Mobiles Menü ein-/ausklappen
+  // Toggle mobile menu
   var toggle = document.querySelector('.nav-toggle');
   var links = document.getElementById('nav-links');
   if (toggle && links) {
@@ -677,19 +684,8 @@
       });
     });
   }
-<script>
-(function(){
-  var user = "miira.hill";
-  var domain = "uni-a.de";
-  var emailHTML = '<a href="mailto:' + user + '@' + domain + '">' + user + '@' + domain + '</a>';
 
-  var spots = document.querySelectorAll('#email-contact, #email-impressum');
-  spots.forEach(function(spot){
-    spot.innerHTML = emailHTML;
-  });
-})();
-</script>
-  // Akkordeon: Beim Öffnen eines Themas alle anderen automatisch schließen
+  // Accordion: automatically close all other topics when one is opened
   var topics = document.querySelectorAll('details.topic');
   topics.forEach(function(detail){
     detail.addEventListener('toggle', function(){
@@ -701,7 +697,7 @@
     });
   });
 
-  // Klick auf Navigationslink öffnet automatisch das passende Thema
+  // Clicking a navigation link automatically opens the matching topic
   document.querySelectorAll('a[href^="#"]').forEach(function(link){
     link.addEventListener('click', function(){
       var id = link.getAttribute('href').slice(1);
@@ -710,6 +706,15 @@
       var detailsEl = target.tagName.toLowerCase() === 'details' ? target : target.closest('details.topic');
       if (detailsEl) detailsEl.open = true;
     });
+  });
+
+  // Email obfuscation (protects against simple spam bots)
+  var user = "miira.hill";
+  var domain = "uni-a.de";
+  var emailHTML = '<a href="mailto:' + user + '@' + domain + '">' + user + '@' + domain + '</a>';
+
+  document.querySelectorAll('#email-impressum, #email-datenschutz').forEach(function(spot){
+    spot.innerHTML = emailHTML;
   });
 })();
 </script>
