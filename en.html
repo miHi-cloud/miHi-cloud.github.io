@@ -645,12 +645,12 @@
     Faculty of Philosophy and Social Sciences<br>
     Universitätsstraße 10<br>
     D-86159 Augsburg, Germany<br>
-    Email: <a href="mailto:miira.hill@uni-a.de">miira.hill@uni-a.de</a></p>
+    Email: <span id="email-impressum">[email loading…]</span></p>
   </section>
 
   <section id="datenschutz">
     <h2>Privacy Policy</h2>
-    <p>The controller responsible for data processing within the meaning of the General Data Protection Regulation (GDPR) is Dr. Miira Hill, University of Augsburg, Chair of Sociology, Universitätsstraße 10, D-86159 Augsburg, Germany, <a href="mailto:miira.hill@uni-a.de">miira.hill@uni-a.de</a>.</p>
+    <p>The controller responsible for data processing within the meaning of the General Data Protection Regulation (GDPR) is Dr. Miira Hill, University of Augsburg, Chair of Sociology, Universitätsstraße 10, D-86159 Augsburg, Germany, <span id="email-datenschutz">[email loading…]</span>.</p>
     <p><strong>Hosting</strong><br>
     This website is hosted via GitHub Pages, a service provided by GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA (part of Microsoft Corporation). When this page is accessed, GitHub automatically processes so-called server log files transmitted by your browser. These may include, among other things: IP address, date and time of the request, browser type and version, operating system used, and the previously visited page (referrer URL). This data processing is carried out by GitHub as an independently responsible party; further information can be found in <a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement" target="_blank" rel="noopener">GitHub's Privacy Statement</a>. As the service is provided by a provider based in the USA, a transfer of data to the USA cannot be ruled out.</p>
     <p><strong>No Own Cookies or Tracking Tools</strong><br>
@@ -703,6 +703,15 @@
       var detailsEl = target.tagName.toLowerCase() === 'details' ? target : target.closest('details.topic');
       if (detailsEl) detailsEl.open = true;
     });
+  });
+
+  // Email obfuscation (protects against simple spam bots)
+  var user = "miira.hill";
+  var domain = "uni-a.de";
+  var emailHTML = '<a href="mailto:' + user + '@' + domain + '">' + user + '@' + domain + '</a>';
+
+  document.querySelectorAll('#email-impressum, #email-datenschutz').forEach(function(spot){
+    spot.innerHTML = emailHTML;
   });
 })();
 </script>
